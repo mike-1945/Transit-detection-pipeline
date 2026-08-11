@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated results
+results/*.csv
+
+# Generated figures
+figures/*.png
+figures/*.jpg
+figures/*.jpeg
+figures/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+# Downloaded Kepler/MAST data
+data/
